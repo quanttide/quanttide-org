@@ -26,8 +26,7 @@
 | `docs/essay` | 组织管理札记 (git submodule → quanttide-essay-of-organization-management) |
 | `docs/gallery` | 组织管理案例集 (git submodule → quanttide-gallery-of-organization-management) |
 | `examples/quanttide-org-lab` | 组织管理实验室 (git submodule → quanttide-org-lab) |
-| `apps/qtcloud-org` | QtCloud 组织管理应用 (git submodule) |
-| `apps/qtorg` | 量潮组织中心，组织管理档案公开展示 (git submodule) |
+| `apps/qtcloud-org` | QtCloud 组织管理应用 (git submodule)；`src/lite` 为组织中心公开展示端（承接原 qtorg 站点） |
 | `data/journal` | 组织管理日志 (git submodule → quanttide-journal-of-organization-management) |
 | `data/context` | 组织管理语境 (git submodule → quanttide-context-of-organization-management) |
 | `data/intention` | 组织管理意图 (git submodule → quanttide-intention-of-organization-management) |
